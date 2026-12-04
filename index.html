@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>รักนี้ดูได้ - หาหนังรักดู</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <span class="logo">รักนี้ดูได้</span>
+        <div class="links">
+            <a href="#home">หน้าแรก</a>
+            <a href="#movies">หนังรัก</a>
+            <a href="#about">เกี่ยวกับเรา</a>
+            <button id="theme-btn">โหมดมืด</button>
+        </div>
+    </nav>
+
+    <header id="home">
+        <h1>หาหนังรักดูคืนนี้</h1>
+        <p>รวมหนังรักไทยและต่างประเทศ เลือกตามประเทศ หรือให้เราสุ่มให้</p>
+        <img src="images/hero.jpg" alt="ภาพบรรยากาศดูหนัง">
+        <br>
+        <button id="random-btn">สุ่มหนังให้ฉัน</button>
+        <div id="random-result"></div>
+    </header>
+
+    <section id="movies">
+        <h2>หนังรัก</h2>
+        <input type="text" id="search" placeholder="ค้นหาชื่อหนัง...">
+        <div id="filters">
+            <button data-country="ทั้งหมด" class="active">ทั้งหมด</button>
+            <button data-country="ไทย">ไทย</button>
+            <button data-country="เกาหลี">เกาหลี</button>
+            <button data-country="ญี่ปุ่น">ญี่ปุ่น</button>
+            <button data-country="ตะวันตก">ตะวันตก</button>
+        </div>
+        <div id="movie-list"></div>
+    </section>
+
+    <section id="about">
+        <h2>เกี่ยวกับเรา</h2>
+        <p>เว็บนี้ทำขึ้นเพื่อช่วยคนที่ไม่รู้จะดูอะไร ให้เลือกหนังรักได้เร็วขึ้น เขียนโดย chcherdc และ nichanha</p>
+    </section>
+
+    <footer>© 2026 รักนี้ดูได้</footer>
+    <script src="script.js"></script>
+</body>
+</html>
